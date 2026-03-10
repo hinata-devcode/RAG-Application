@@ -12,6 +12,7 @@ __pycache__/
 chroma_db/
 logs/
 *.log
+logs
 
 # === IDE & OS ===
 .DS_Store
